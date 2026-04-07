@@ -1,16 +1,44 @@
-## Hi there 👋
+# 👋 Hi, I'm Onur
 
-<!--
-**onurbasdas-sh/onurbasdas-sh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📱 Senior iOS Developer
+I build scalable and maintainable iOS applications using Swift, UIKit, and SwiftUI.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+* 📍 Istanbul
+* 🏢 Currently working at StartupHeros
+* 🧠 Focus areas:
+
+  * Clean Architecture & Modularization
+  * Swift Concurrency (async/await, actors)
+  * Performance & Profiling (Instruments)
+  * Scalable iOS architectures
+
+---
+
+## 🧱 Tech Stack
+
+* **Language:** Swift
+* **UI:** UIKit, SwiftUI
+* **Architecture:** MVVM, Clean Architecture, Modular Architecture
+* **Concurrency:** GCD, async/await, Actors
+* **Tools:** Xcode, Instruments, SPM, Fastlane
+* **Networking:** URLSession, REST APIs, Codable
+
+---
+
+## ✍️ Writing
+
+I write about iOS development, performance, and architecture.
+
+👉 https://medium.com/@onurbasdas
+
+---
+
+## 📫 Contact
+
+* 💼 LinkedIn: https://www.linkedin.com/in/onur-basdas/
+* 🌐 Website: https://onurbasdas-blog.vercel.app
+* ✉️ Email: onur.basdas@migrosonline.com
